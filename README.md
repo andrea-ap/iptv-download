@@ -28,7 +28,7 @@ il lunedì, quando esce una nuova versione stabile di [MPC-BE](https://github.co
 - Comandi utili: **Pag giù / Pag su** canale successivo/precedente, **F11** o **doppio clic sul video** schermo intero,
   **Esc** esce dallo schermo intero. Nel menu **Riproduzione** ci sono anche Pausa, Ferma e Riapri il canale.
 - **Guida TV**: sotto il nome del canale compare il programma in onda; in basso "Ora" e "Dopo".
-  Si accende e si spegne da **Riproduzione > Guida TV (prova)**.
+  Si accende e si spegne da **Riproduzione > Guida TV**.
 
 ## Lettore esterno MPC-BE (incluso)
 
