@@ -30,6 +30,38 @@ il lunedì, quando esce una nuova versione stabile di [MPC-BE](https://github.co
 - **Guida TV**: sotto il nome del canale compare il programma in onda; in basso "Ora" e "Dopo".
   Si accende e si spegne da **Riproduzione > Guida TV**.
 
+### Guida TV completa
+- Si apre con **Ctrl+G**, da **Riproduzione > Guida TV completa…** o con un clic su "Ora / Dopo" in basso.
+- A sinistra i canali che hanno la guida (con **Tutti** o **★ Preferiti** e la ricerca per nome),
+  a destra i programmi di **Oggi** o **Domani**. Il programma in onda è evidenziato con "In onda ora".
+- **Guarda** fa partire il canale scelto. **Esc** chiude la guida.
+- La guida va accesa (Riproduzione > Guida TV) e copre i canali dei paesi dei tuoi preferiti.
+
+### Finestra mini sempre in primo piano
+- Si apre con **Ctrl+M**, con il pulsante accanto a "schermo intero" nella barra in basso
+  o da **Riproduzione > Finestra mini sempre in primo piano**.
+- Resta solo il video, piccolo, in basso a destra, sopra a tutte le altre finestre:
+  puoi continuare a guardare mentre usi altri programmi.
+- **Pag giù / Pag su** cambiano canale anche in mini.
+- Per tornare alla finestra normale: **doppio clic sul video**, **Esc** o di nuovo **Ctrl+M**.
+
+### Scorciatoie da tastiera
+| Tasto | Cosa fa |
+|---|---|
+| Pag giù / Pag su | canale successivo / precedente |
+| F11 o doppio clic sul video | schermo intero |
+| Ctrl+M | finestra mini sempre in primo piano |
+| Ctrl+G | guida TV completa |
+| Ctrl+E | apre il canale nel lettore esterno MPC-BE |
+| Esc | esce da schermo intero, finestra mini o guida |
+
+## Novità
+- **1.0.31:** finestra mini sempre in primo piano (Ctrl+M).
+- **1.0.28:** guida TV completa con i programmi di oggi e domani (Ctrl+G).
+- **1.0.25:** la voce di menu "Guida TV (prova)" diventa "Guida TV".
+- **1.0.23:** licenza GPL v3, codice sorgente allegato a ogni release.
+- **1.0.21:** aggiornamento automatico dall'app e MPC-BE stabile sempre aggiornato.
+
 ## Lettore esterno MPC-BE (incluso)
 
 L'app ha due lettori:
