@@ -56,6 +56,7 @@ il lunedì, quando esce una nuova versione stabile di [MPC-BE](https://github.co
 | Esc | esce da schermo intero, finestra mini o guida |
 
 ## Novità
+- **1.0.37:** la lettura delle playlist è più precisa: le opzioni `#EXTVLCOPT` (User-Agent, Referer) e `#EXTGRP` (gruppo) scritte prima della riga `#EXTINF` ora valgono per il canale, così alcuni canali che prima non si aprivano o finivano senza gruppo funzionano.
 - **1.0.34:** correzioni: l'app non si chiude più con i canali presenti due volte nella playlist (es. Free-TV); all'avvio un canale "sempre in MPC-BE" resta solo selezionato invece di aprire MPC-BE da solo; i canali lenti a partire non vengono più riaperti mentre caricano; la scritta "Il canale non si apre" sparisce se il canale riparte; il file di registro non cresce più senza limite; con l'app aperta per giorni la guida TV si ricarica a ogni nuovo giorno.
 - **1.0.31:** finestra mini sempre in primo piano (Ctrl+M).
 - **1.0.28:** guida TV completa con i programmi di oggi e domani (Ctrl+G).
